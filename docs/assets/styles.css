@@ -383,6 +383,26 @@ h1 .serif { display: inline-block; margin-top: 7px; }
   .language-visual { font-size: .65rem; gap: 8px; padding-inline: 12px; }
 }
 
+@keyframes disclosure-fade {
+  from { opacity: 0; transform: translateY(5px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+@media screen and (prefers-reduced-motion: no-preference) {
+  .project-details[open] .details-content,
+  .supporting-project[open] .supporting-body { animation: disclosure-fade 220ms ease-out; }
+  .project-details summary > span,
+  .summary-indicator { transition: transform 180ms ease; }
+}
+
+@media screen and (hover: hover) and (pointer: fine) and (prefers-reduced-motion: no-preference) {
+  .project-card, .featured-project, .education-card { transition: transform 220ms ease, box-shadow 220ms ease; }
+  .project-card:hover, .featured-project:hover, .education-card:hover { transform: translateY(-3px); box-shadow: 0 16px 34px -22px var(--shadow); }
+  .button { transition: background 150ms ease, transform 180ms ease; }
+  .button:hover { transform: translateY(-2px); }
+  .button:active { transform: translateY(0); }
+}
+
 @media (prefers-reduced-motion: reduce) {
   html { scroll-behavior: auto; }
   *, *::before, *::after { transition: none !important; animation: none !important; }

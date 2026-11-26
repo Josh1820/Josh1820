@@ -22,6 +22,7 @@ Open <http://127.0.0.1:4178>. Stop the server with Ctrl+C.
 - `docs/index.html`: Website content, project summaries and navigation.
 - `docs/assets/styles.css`: Colours, typography and responsive layout.
 - `docs/assets/main.js`: Mobile navigation enhancement and current section indicator.
+- `docs/assets/motion.js`: One-time scroll reveals for headings, cards and timeline entries, with short staggered entrances on desktop. Uses native browser animation APIs and respects reduced-motion preferences, keyboard focus and printing. Content remains visible without JavaScript or animation support.
 - `docs/assets/theme.js`: Applies the saved light/dark preference before the page paints. Dark mode is the default, regardless of the device preference; the header toggle remembers an explicit light or dark choice locally.
 - `docs/projects/README.md`: Longer project notes.
 
@@ -32,6 +33,7 @@ Keep the profile, website and project notes consistent. Confirm project ownershi
 - Check narrow mobile and desktop widths, including long headings and navigation.
 - Use Tab, Shift+Tab, Enter and Escape to check the menu, links and project disclosures.
 - Confirm the skip link reaches the main content and focus remains visible.
+- Scroll through the page to check that reveals play once, and verify that keyboard focus immediately clears an entrance effect. Check that enabling reduced motion stops running effects and keeps all content visible.
 - Check the page with reduced motion, increased text size and JavaScript disabled.
 - Confirm all links and page assets load from a subdirectory as well as the site root.
 - Review project claims and repository visibility before adding external source links.
